@@ -3,8 +3,6 @@
 Thumbs.db
 
 # Secrets
-.env
-.env.local
 .env.*.local
 
 # Project artifacts
@@ -12,3 +10,8 @@ node_modules/
 dist/
 build/
 *.log
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
